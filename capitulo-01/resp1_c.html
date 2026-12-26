@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resp ex3</title>
+  </head>
+  <body>
+    <script>
+      // LOJA: LER PREÇO DE UM PRODUTO E INFORME AS OPÇÕES DE PAGAMENTO. CALCULAR E INFORMAR O VALOR À VISTA E PARCELADO EM 3X.
+      const preco = Number(prompt("valor: ")); // entrada
+      const desconto = preco - preco * 0.1; // processamento
+      const parcelado = preco / 3; // processamento
+      alert(
+        `Valor total R$: ${desconto.toFixed(2)} ou em 3x de R$: ${parcelado.toFixed(2)}`, // saída
+      );
+    </script>
+  </body>
+</html>
