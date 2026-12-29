@@ -14,7 +14,7 @@ frm.addEventListener("submit", (e) => {
   const total = conta + pre + pre;
   // Saída
   resp.innerText = `${pro} - Promoção: Leve 3 por R$: ${total.toFixed(2)}`;
-  resp1.innerText = `O 3 produto custa apenas R$: 3.00`;
+  resp1.innerText = `O 3 produto custa apenas R$: ${conta.toFixed(2)}`;
 
   // impede do form enviar
   e.preventDefault();
